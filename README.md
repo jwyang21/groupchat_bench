@@ -2,7 +2,7 @@
 
 **A benchmark for evaluating LLM agents on long-term understanding of
 realistic group chats.**
-**[paper](https://arxiv.org/pdf/2406.13144)**
+**[[Paper]](https://arxiv.org/pdf/2406.13144)**
 
 Code and data release for **GroupChat-Bench**, a benchmark that evaluates
 LLM agents on long-term understanding of realistic, multi-party group-chat
